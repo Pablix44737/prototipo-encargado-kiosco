@@ -45,7 +45,7 @@ public class VentanaPrincipalEncargado extends JFrame implements NavegadorPantal
 
         inicializarVentana();
         inicializarPantallas();
-        programarCierreCajaDiario();
+        programarAvisoCierreCaja();
     }
 
     private void inicializarVentana() {
@@ -74,7 +74,7 @@ public class VentanaPrincipalEncargado extends JFrame implements NavegadorPantal
      * (por si a las 23:00 hs el sistema estaba cerrado) y después sigue
      * revisando para avisar el cierre del día cuando lleguen las 23:00 hs.
      */
-    private void programarCierreCajaDiario() {
+    private void programarAvisoCierreCaja() {
         notificarUltimoCierreCaja();
         Timer temporizador = new Timer(INTERVALO_REVISION_MS, e -> notificarUltimoCierreCaja());
         temporizador.start();
