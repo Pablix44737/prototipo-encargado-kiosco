@@ -15,7 +15,7 @@ import javax.swing.Timer;
  */
 public class VentanaPrincipalEncargado extends JFrame implements NavegadorPantallas {
 
-    public static final String MENU_PRINCIPAL = "menu_principal";
+    public static final String MENU_ENCARGADO = "menu_encargado";
     public static final String APERTURA_CUENTA = "apertura_cuenta";
     public static final String CONSUMO_PERSONAL = "consumo_personal";
     public static final String CIERRE_CAJA = "cierre_caja";
@@ -34,7 +34,7 @@ public class VentanaPrincipalEncargado extends JFrame implements NavegadorPantal
     private final CardLayout cardLayout;
     private final JPanel contenedorPantallas;
 
-    private PanelMenuPrincipal panelMenuPrincipal;
+    private PanelMenuEncargado panelMenuEncargado;
     private PanelCierreCaja panelCierreCaja;
     private LocalDate fechaUltimoCierreNotificado;
 
@@ -57,16 +57,16 @@ public class VentanaPrincipalEncargado extends JFrame implements NavegadorPantal
     }
 
     private void inicializarPantallas() {
-        panelMenuPrincipal = new PanelMenuPrincipal(this);
+        panelMenuEncargado = new PanelMenuEncargado(this);
         panelCierreCaja = new PanelCierreCaja(this);
 
-        contenedorPantallas.add(panelMenuPrincipal, MENU_PRINCIPAL);
+        contenedorPantallas.add(panelMenuEncargado, MENU_ENCARGADO);
         contenedorPantallas.add(new PanelAperturaCuenta(this), APERTURA_CUENTA);
         contenedorPantallas.add(new PanelConsumoPersonal(this), CONSUMO_PERSONAL);
         contenedorPantallas.add(panelCierreCaja, CIERRE_CAJA);
         contenedorPantallas.add(new PanelConsultaProductos(this), CONSULTA_PRODUCTOS);
 
-        mostrarPantalla(MENU_PRINCIPAL);
+        mostrarPantalla(MENU_ENCARGADO);
     }
 
     /**
@@ -92,7 +92,7 @@ public class VentanaPrincipalEncargado extends JFrame implements NavegadorPantal
 
         if (!fechaUltimoCierre.equals(fechaUltimoCierreNotificado)) {
             fechaUltimoCierreNotificado = fechaUltimoCierre;
-            panelMenuPrincipal.presentarNotificacionCierreCaja(fechaUltimoCierre);
+            panelMenuEncargado.presentarNotificacionCierreCaja(fechaUltimoCierre);
         }
     }
 

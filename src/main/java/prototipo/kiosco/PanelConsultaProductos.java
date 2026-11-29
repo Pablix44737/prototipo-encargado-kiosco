@@ -146,7 +146,7 @@ public class PanelConsultaProductos extends JPanel {
         acciones.setOpaque(false);
 
         JButton btnVolver = new JButton("Volver al menú");
-        btnVolver.addActionListener(e -> navegador.mostrarPantalla(VentanaPrincipalEncargado.MENU_PRINCIPAL));
+        btnVolver.addActionListener(e -> navegador.mostrarPantalla(VentanaPrincipalEncargado.MENU_ENCARGADO));
         acciones.add(btnVolver);
 
         JPanel pie = new JPanel(new BorderLayout(0, 8));

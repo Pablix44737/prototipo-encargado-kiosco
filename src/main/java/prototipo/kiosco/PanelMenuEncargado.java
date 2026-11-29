@@ -24,7 +24,7 @@ import javax.swing.JPanel;
 import javax.swing.JPopupMenu;
 import javax.swing.SwingConstants;
 
-public class PanelMenuPrincipal extends JPanel {
+public class PanelMenuEncargado extends JPanel {
 
     private static final DateTimeFormatter FORMATO_FECHA = DateTimeFormatter.ofPattern("dd/MM/yyyy");
 
@@ -34,7 +34,7 @@ public class PanelMenuPrincipal extends JPanel {
     private final JButton btnNotificaciones;
     private final JPopupMenu popNotificaciones = new JPopupMenu();
 
-    public PanelMenuPrincipal(NavegadorPantallas navegador) {
+    public PanelMenuEncargado(NavegadorPantallas navegador) {
         this.navegador = navegador;
         setLayout(new BorderLayout(0, 24));
         EstilosUI.aplicarMargenGeneral(this);

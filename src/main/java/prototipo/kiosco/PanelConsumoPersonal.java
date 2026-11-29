@@ -70,7 +70,7 @@ public class PanelConsumoPersonal extends JPanel {
         acciones.setOpaque(false);
 
         JButton btnVolver = new JButton("Volver al menú");
-        btnVolver.addActionListener(e -> navegador.mostrarPantalla(VentanaPrincipalEncargado.MENU_PRINCIPAL));
+        btnVolver.addActionListener(e -> navegador.mostrarPantalla(VentanaPrincipalEncargado.MENU_ENCARGADO));
 
         JButton btnRegistrar = EstilosUI.crearBotonPrincipal("Registrar consumo");
         btnRegistrar.addActionListener(e -> JOptionPane.showMessageDialog(this,

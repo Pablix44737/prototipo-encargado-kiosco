@@ -86,7 +86,7 @@ public class PanelCierreCaja extends JPanel {
         acciones.setOpaque(false);
 
         JButton btnVolver = new JButton("Volver al menú");
-        btnVolver.addActionListener(e -> navegador.mostrarPantalla(VentanaPrincipalEncargado.MENU_PRINCIPAL));
+        btnVolver.addActionListener(e -> navegador.mostrarPantalla(VentanaPrincipalEncargado.MENU_ENCARGADO));
 
         JButton btnImprimir = EstilosUI.crearBotonPrincipal("Imprimir");
         btnImprimir.addActionListener(e -> imprimirInformeCierreCaja());
